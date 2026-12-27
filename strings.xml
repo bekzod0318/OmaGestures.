@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">OmaGestures</string>
+    <string name="service_description">Жесты навигации: свайп от краёв — «Назад», снизу вверх — «Домой» и «Недавние». Приложение не собирает данные и не использует сеть.</string>
+</resources>
