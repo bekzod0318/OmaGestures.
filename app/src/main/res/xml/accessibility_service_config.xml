@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:description="Жесты навигации: свайп от краёв — Назад, снизу вверх — Домой и Недавние. Без сети и сбора данных."
+    android:notificationTimeout="100" />
